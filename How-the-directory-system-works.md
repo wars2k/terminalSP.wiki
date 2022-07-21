@@ -55,9 +55,7 @@ After this has finished, a new directory exists, and it has been added to the co
 
 Changing directories is accomplished with the `cd <args>` command. 
 
-First, the function checks if `args` is calling a private directory. For detailed info on this part of the function, see this page:
-
-[[Checking for private directories](https://www.notion.so/Checking-for-private-directories-6979d5a229e9407f8994e6ca393a496b)](https://www.notion.so/Checking-for-private-directories-6979d5a229e9407f8994e6ca393a496b)
+First, the function checks if `args` is calling a private directory. For detailed info on this part of the function, see the Private Directories page.
 
 Next, a series of `else if` statements determines what directory to change to. 
 
