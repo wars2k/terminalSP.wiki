@@ -1,6 +1,5 @@
-# How the directory system works
 
-### Overview
+## Overview
 
 Directories and Bookmarks are stored in localstorage. 
 
@@ -24,7 +23,7 @@ var path = "/"
 
 This sets the path as the root directory, and this path is only changed when `cd` is used. 
 
-### Making new directories
+## Making new directories
 
 ![mkdirExample.JPG](examples/mkdirExample.JPG)
 
@@ -54,7 +53,7 @@ line.innerText = args2 + " directory created.";
 
 After this has finished, a new directory exists, and it has been added to the content of its parent’s localstorage. Additionally, the directory has a content of its own name in all caps. 
 
-### Changing Directories
+## Changing Directories
 
 ![cdExample.JPG](examples/cdExample.JPG)
 
@@ -91,7 +90,7 @@ Next, a series of `else if` statements determines what directory to change to.
     
 4. The final `else` statement is used for errors. It simply returns to the root directory and outputs an error. 
 
-### Listing the contents of a directory
+## Listing the contents of a directory
 
 The `ls` command outputs the sub-directories and bookmarks located within the current directory. 
 
@@ -106,7 +105,7 @@ function ls() {
 
 To do this, the function simply outputs the localStorage of the current path. 
 
-### Removing a Directory
+## Removing a Directory
 
 The `rmdir <args>` command is used to remove directories. 
 
