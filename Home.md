@@ -19,4 +19,4 @@ Bookmarks are created with the `make <name> <link>` command.
 3. Use `ls` to ensure the new bookmark has been added to the current directory. 
 4. Type `go <name>` to open the bookmark’s link in a new tab. 
 
-If you forget what your bookmark links to, use `inspect <name>` to output the bookmark’s link in the terminal.
+If you forget what your bookmark links to, use `inspect <name>` to output the bookmark’s link in the terminal. Use 'rm <name>' to delete a bookmark.
