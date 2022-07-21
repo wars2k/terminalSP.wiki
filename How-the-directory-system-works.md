@@ -25,7 +25,7 @@ This sets the path as the root directory, and this path is only changed when `cd
 
 ## Making new directories
 
-![mkdirExample.JPG](../examples/mkdirExample.JPG)
+![mkdirExample.JPG](examples/mkdirExample.JPG)
 
 When a new directory is made with `mkdir <name>`, a new localStorage instance is created: 
 
