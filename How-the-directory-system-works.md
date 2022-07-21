@@ -25,8 +25,6 @@ This sets the path as the root directory, and this path is only changed when `cd
 
 ## Making new directories
 
-![mkdirExample.JPG](examples/mkdirExample.JPG)
-
 When a new directory is made with `mkdir <name>`, a new localStorage instance is created: 
 
 ```jsx
@@ -54,8 +52,6 @@ line.innerText = args2 + " directory created.";
 After this has finished, a new directory exists, and it has been added to the content of its parent’s localstorage. Additionally, the directory has a content of its own name in all caps. 
 
 ## Changing Directories
-
-![cdExample.JPG](examples/cdExample.JPG)
 
 Changing directories is accomplished with the `cd <args>` command. 
 
