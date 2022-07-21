@@ -25,6 +25,8 @@ This sets the path as the root directory, and this path is only changed when `cd
 
 ## Making new directories
 
+[[https://github.com/wars2k/terminalSP/blob/main/examples/mkdirExample.JPG|alt=mkdirExample]]
+
 When a new directory is made with `mkdir <name>`, a new localStorage instance is created: 
 
 ```jsx
