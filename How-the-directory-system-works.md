@@ -55,6 +55,8 @@ After this has finished, a new directory exists, and it has been added to the co
 
 ## Changing Directories
 
+[[https://github.com/wars2k/terminalSP/blob/main/examples/cdExample.JPG|alt=cdExample]]
+
 Changing directories is accomplished with the `cd <args>` command. 
 
 First, the function checks if `args` is calling a private directory. For detailed info on this part of the function, see the Private Directories page.
