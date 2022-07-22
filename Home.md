@@ -9,6 +9,7 @@ For more information as well as instructions to create new functions, look throu
 - `youtube <search terms>`
 - `spotify <search terms>`
 - `googlemaps <search terms>`
+- `twitch <search terms>`
 
 ## Creating Bookmarks
 
