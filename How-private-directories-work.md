@@ -2,7 +2,7 @@ Private directories are any directories that include the `privatekey` in their n
 
 Private directories are password protected. The default password is “admin”, but the password can be changed with the `mkpassword <new password>` command when inside of a private directory. 
 
-![privateExample.JPG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/df496183-7b8f-46d2-9e05-a6e35cd49d61/privateExample.jpg)
+[[https://github.com/wars2k/terminalSP/blob/main/examples/privateExample.JPG|alt=mkdirExample]]
 
 ## Code Details
 
