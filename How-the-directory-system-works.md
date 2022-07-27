@@ -83,8 +83,17 @@ Next, a series of `else if` statements determines what directory to change to.
     else if (args2 =="") {
     		path = "/";
     ```
-    
-2. If `args2` includes “/” and we are in the “/” directory, then we can navigate directly to any directory. 
+2. If `args` is equal to "../", then we move backwards one directory: 
+
+   ```jsx
+   else if (args2 =="../") { //this command is used to move back a directory. 
+		var newPath = path.slice(0, -1); //removes first instance of "/"
+		var newPath2 = newPath.substring(1); //removes last instance of "/"
+		var newPath3 = newPath2.substring(0, newPath2.lastIndexOf("/") + 1); //splits at last instance of "/"
+		path = "/" + newPath3;
+   ```
+
+3. If `args2` includes “/” and we are in the “/” directory, then we can navigate directly to any directory. 
     
     ```jsx
     else if (args2.includes("/") && path == "/" && localStorage.getItem(args2) != null ) {
@@ -93,14 +102,14 @@ Next, a series of `else if` statements determines what directory to change to.
     
     For example, with this statement it is possible to navigate from `/` directly to `/default/testdirectory/testsdirectory2` .
     
-3. This statement is used for navigating between parent and child directories. It checks to make sure that the destination child directory is included in the parent directory’s localStorage.
+4. This statement is used for navigating between parent and child directories. It checks to make sure that the destination child directory is included in the parent directory’s localStorage.
     
     ```jsx
     else if (localStorage.getItem(path).includes(args2)) {
     		path = path + args2 + "/";
     ```
     
-4. The final `else` statement is used for errors. It simply returns to the root directory and outputs an error. 
+5. The final `else` statement is used for errors. It simply returns to the root directory and outputs an error. 
 
 ## Listing the contents of a directory
 
