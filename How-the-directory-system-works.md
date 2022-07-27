@@ -40,6 +40,20 @@ localStorage.setItem(dirPath, args3);
 
 When a new directory is made in localStorage, its value is set as its own name in all caps. This serves as a sort of title when using `ls` in the newly created directory. 
 
+Additionally, another localStorage instance is set to hold the date and time that this directory was created: 
+
+```jsx
+var date = new Date();
+var hour = date.getHours();
+var min = date.getMinutes();
+var month = date.getMonth() + 1;
+var dateDay = date.getDate();
+var year = date.getFullYear();
+localStorage.setItem(dirPath + ".date", month + "/" + dateDay + "/" + year + " " + hour + ":" + min);
+```
+
+This localStorage gets its name by adding `.date` to the normal directory's name. This information is accessible with the `info` command.
+
 Next, the newly created directory needs to be added to the contents of its parent’s localStorage instance. If it’s not in its parent’s localStorage, then this newly created directory won’t be accessible with `cd`. 
 
 ```jsx
