@@ -8,7 +8,7 @@ For example, typing “weather boston” outputs the current temperature, condit
 
 Follow these steps to make the weather command function as expected. 
 
-1. Sign up for a free API key on the [[OpenWeatherMap](https://openweathermap.org/price)](https://openweathermap.org/price) website. 
+1. Sign up for a free API key on the [OpenWeatherMap](https://openweathermap.org/price)](https://openweathermap.org/price) website. 
 2. Create a new file in the root directory of *terminalSP* named `config.js`. 
 3. In this file, create an array with the following information: 
     
