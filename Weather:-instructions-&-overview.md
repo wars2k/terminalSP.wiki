@@ -19,3 +19,5 @@ Follow these steps to make the weather command function as expected.
     ```
     
 4. Save this file, and be sure to include it in your `.gitignore` file to prevent accidentally publishing your API key on Github.
+
+Now, `config.MY_KEY` will be called wherever the API key is needed. 
