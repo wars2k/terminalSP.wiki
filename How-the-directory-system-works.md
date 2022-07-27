@@ -156,3 +156,27 @@ else if(localStorage.getItem(path).includes(shortArgs)) {
 ```
 
 Finally, if the requested directory does not exist, then the terminal outputs an error.
+
+## Getting directory info
+
+When a new directory is created with `mkdir`, a localStorage instance named `<directory_name>.date` is created with the current date and time as its content. 
+
+To access this information, use the `info` command inside a directory. 
+
+```jsx
+function info() {
+	var line = document.createElement("div");
+	createEntry();
+	document.getElementById("terminalContent").prepend(line);
+	if (localStorage.getItem(path + ".date") == null)
+	{
+		line.innerHTML = "<span class='warning'>ERROR: no info found for " + path;
+	} else {
+		line.innerText = localStorage.getItem(path + ".date");
+	}
+}
+```
+
+The function checks to see if date information for the current directory exists. If it doesn't, the terminal outputs an error. 
+
+If it does, `localStorage.getItem(<directory_name>.date)` is put on a new line in the terminal. 
